@@ -656,6 +656,7 @@ zoznam.sk##a[href^="https://boxu.sk"]
 ! ---------- ABP Extended filters ---------- !
 !
 allegro.cz##.opbox-sheet.card:has(div[data-box-name^="allegro.ads."])
+alza.cz,alza.sk#?#.browsingitem:-abp-has(.sponsoredcommodity)
 csfd.cz#?#.widget-group-2 li:-abp-has(div.ad-pmg)
 csfd.cz#?#.ct-related:-abp-contains(/^\s+Reklama/)
 doktorka.cz#?#.block-imageblock:-abp-contains(Reklama)
