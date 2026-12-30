@@ -569,6 +569,11 @@ webshare.cz##[class^="ws-banner-"]
 webtrh.cz##.banner
 www.seznam.cz##div.ogm-sticky-repeater
 www.seznam.cz##div.ad-exclusive
+www.seznam.cz###timeline li.mol-feed__item:has(a[href*="/ad-info#"], .mol-advert-header__close, .mol-feed-item-placeholder__card)
+www.seznam.cz###timeline li.mol-feed__item:has(.ogm-goods-promo-carousel)
+www.seznam.cz##main [id^="boxik-"]:has(.gadget--reklama, [data-draggable-handler] > h2:not(.mol-gadget-header-title) a[href*="utm_source=homepage"])
+www.seznam.cz##main [id^="boxik-"]:has(.mol-zbozi-vanoce-gadget-content__categories, h2 a[href^="https://www.zbozi.cz/tipy-na-darky/"])
+www.seznam.cz##main .ogm-columns__column > div > .d-flex > div[style*="height:"][style*="flex"]:has(> div[style*="top:"])
 zakonyprolidi.cz##.SkyLeft.Banner
 zdopravy.cz##.otherAds
 zdopravy.cz##.otherAds#gm-outstream+div
